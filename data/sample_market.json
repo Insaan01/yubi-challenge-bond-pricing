@@ -1,0 +1,144 @@
+{
+  "valuation_date": "2026-09-20",
+  "zero_curve": {
+    "tenors": ["0.25", "0.5", "1.0", "2.0", "3.0", "5.0", "7.0", "10.0", "15.0", "30.0"],
+    "zero_rates": ["0.0645", "0.0655", "0.0668", "0.0680", "0.0692", "0.0708", "0.0715", "0.0722", "0.0734", "0.0745"]
+  },
+  "bonds": [
+    {
+      "isin": "IN0020260072",
+      "description": "10Y Sovereign G-Sec 7.18% 2036 (30E/360 Semi-Annual)",
+      "face_value": "100",
+      "coupon_rate": "0.0718",
+      "issue_date": "2026-06-15",
+      "maturity_date": "2036-06-15",
+      "frequency": 2,
+      "day_count": "30E/360",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_type": "SHORT_FRONT",
+      "end_of_month": false,
+      "ex_dividend_days": 0,
+      "market_ytm": "0.0728",
+      "z_spread_bps": "10",
+      "coupon_steps": [],
+      "amortization_schedule": []
+    },
+    {
+      "isin": "INE001A07XX1",
+      "description": "AAA Corporate NCD 8.15% Step-Up Amortizing (ACT/ACT ICMA, Short Front Stub)",
+      "face_value": "100",
+      "coupon_rate": "0.0815",
+      "issue_date": "2026-02-01",
+      "maturity_date": "2031-06-15",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_type": "SHORT_FRONT",
+      "end_of_month": false,
+      "ex_dividend_days": 0,
+      "market_ytm": "0.0842",
+      "z_spread_bps": "115",
+      "coupon_steps": [
+        {"effective_date": "2028-06-15", "rate": "0.0875"}
+      ],
+      "amortization_schedule": [
+        {"payment_date": "2029-06-15", "principal_fraction": "0.25"},
+        {"payment_date": "2030-06-15", "principal_fraction": "0.25"}
+      ]
+    },
+    {
+      "isin": "IN002026TB09",
+      "description": "364-Day Zero-Coupon Sovereign T-Bill (ACT/365F)",
+      "face_value": "100",
+      "coupon_rate": "0",
+      "issue_date": "2026-04-02",
+      "maturity_date": "2027-04-01",
+      "frequency": 0,
+      "day_count": "ACT/365F",
+      "business_day_convention": "PRECEDING",
+      "stub_type": "SHORT_FRONT",
+      "end_of_month": false,
+      "ex_dividend_days": 0,
+      "market_ytm": "0.0665",
+      "z_spread_bps": "0",
+      "coupon_steps": [],
+      "amortization_schedule": []
+    },
+    {
+      "isin": "US912828YV68",
+      "description": "5Y US Treasury Benchmark 4.50% (ACT/ACT ICMA, EOM Roll)",
+      "face_value": "100",
+      "coupon_rate": "0.0450",
+      "issue_date": "2025-02-28",
+      "maturity_date": "2030-02-28",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA",
+      "business_day_convention": "FOLLOWING",
+      "stub_type": "SHORT_FRONT",
+      "end_of_month": true,
+      "ex_dividend_days": 0,
+      "market_ytm": "0.0435",
+      "z_spread_bps": "-275",
+      "coupon_steps": [],
+      "amortization_schedule": []
+    },
+    {
+      "isin": "XS2849103321",
+      "description": "Quarterly Corporate Eurobond 7.80% (30/360 US, Ex-Div 7 BD, Long Back Stub)",
+      "face_value": "100",
+      "coupon_rate": "0.0780",
+      "issue_date": "2026-01-15",
+      "maturity_date": "2029-05-30",
+      "frequency": 4,
+      "day_count": "30/360_US",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_type": "LONG_BACK",
+      "end_of_month": false,
+      "ex_dividend_days": 7,
+      "market_ytm": "0.0810",
+      "z_spread_bps": "95",
+      "coupon_steps": [],
+      "amortization_schedule": []
+    },
+    {
+      "isin": "INE752E07AA4",
+      "description": "Monthly-Pay Structured Infra Bond 9.10% (ACT/360, Amortizing)",
+      "face_value": "100",
+      "coupon_rate": "0.0910",
+      "issue_date": "2026-03-31",
+      "maturity_date": "2029-03-31",
+      "frequency": 12,
+      "day_count": "ACT/360",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_type": "SHORT_FRONT",
+      "end_of_month": true,
+      "ex_dividend_days": 0,
+      "market_ytm": "0.0935",
+      "z_spread_bps": "210",
+      "coupon_steps": [],
+      "amortization_schedule": [
+        {"payment_date": "2027-09-30", "principal_fraction": "0.20"},
+        {"payment_date": "2028-09-30", "principal_fraction": "0.30"}
+      ]
+    }
+  ],
+  "rfq_elasticity_case": {
+    "isin": "IN0020260072",
+    "side": "SELL",
+    "trade_notional": "250000000",
+    "bid_levels": [
+      {"price": "99.32", "quantity": "50000000"},
+      {"price": "99.18", "quantity": "75000000"},
+      {"price": "98.95", "quantity": "100000000"},
+      {"price": "98.60", "quantity": "125000000"},
+      {"price": "98.15", "quantity": "150000000"}
+    ]
+  },
+  "primary_auction_case": {
+    "isin": "INE001A07XX1",
+    "reference_clean_price": "100.00",
+    "reference_notional": "500000000",
+    "target_notional": "750000000",
+    "price_elasticity": "-28.0"
+  }
+}

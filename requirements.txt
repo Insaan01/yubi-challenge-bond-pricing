@@ -1,0 +1,10 @@
+numpy==2.5.5
+numba==0.68.1
+llvmlite==0.50.0
+pytest==9.2.0
+hypothesis==6.170.17
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0
+sortedcontainers==2.4.0
